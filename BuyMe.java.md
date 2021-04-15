@@ -1,3 +1,4 @@
+```java
 package net.ponury.faceniff;
 
 import android.app.Dialog;
@@ -112,3 +113,4 @@ public class BuyMe implements AdapterView.OnItemClickListener {
         }
     }
 }
+```
