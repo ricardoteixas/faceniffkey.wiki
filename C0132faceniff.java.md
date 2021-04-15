@@ -1,3 +1,4 @@
+```java
 package net.ponury.faceniff;
 
 import android.app.Activity;
@@ -627,3 +628,4 @@ public class C0132faceniff extends Activity {
         }
     }
 }
+```
