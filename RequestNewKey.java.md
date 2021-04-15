@@ -1,3 +1,4 @@
+```java
 package net.ponury.faceniff;
 
 import android.app.Dialog;
@@ -117,3 +118,4 @@ public class RequestNewKey implements AdapterView.OnItemClickListener {
         }
     }
 }
+```
